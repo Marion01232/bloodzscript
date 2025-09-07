@@ -1,0 +1,215 @@
+  local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+  
+  local Window = Rayfield:CreateWindow({
+     Name = "BloodzScriptHub",
+     Icon = 0, -- Icon in Topbar. Can use Lucide Icons (string) or Roblox Image (number). 0 to use no icon (default).
+     LoadingTitle = "BloodzScriptHub",
+     LoadingSubtitle = "by BloodzScript",
+     ShowText = "Script Hub", -- for mobile users to unhide rayfield, change if you'd like
+     Theme = "Amethyst", -- Check https://docs.sirius.menu/rayfield/configuration/themes
+  
+     ToggleUIKeybind = "K", -- The keybind to toggle the UI visibility (string like "K" or Enum.KeyCode)
+  
+     DisableRayfieldPrompts = false,
+     DisableBuildWarnings = true, -- Prevents Rayfield from warning when the script has a version mismatch with the interface
+  
+     ConfigurationSaving = {
+        Enabled = true,
+        FolderName = ScriptHub, -- Create a custom folder for your hub/game
+        FileName = "Bloodz Script"
+     },
+  
+     Discord = {
+        Enabled = false, -- Prompt the user to join your Discord server if their executor supports it
+        Invite = "noinvitelink", -- The Discord invite code, do not include discord.gg/. E.g. discord.gg/ ABCD would be ABCD
+        RememberJoins = true -- Set this to false to make them join the discord every time they load it up
+     },
+  
+     KeySystem = true, -- Set this to true to use our key system
+     KeySettings = {
+        Title = "Untitled",
+        Subtitle = "Key System",
+        Note = "No method of obtaining the key is provided", -- Use this to tell the user how to get a key
+        FileName = "Key", -- It is recommended to use something unique as other scripts using Rayfield may overwrite your key file
+        SaveKey = true, -- The user's key will be saved, but if you change the key, they will be unable to use your script
+        GrabKeyFromSite = false, -- If this is true, set Key below to the RAW site you would like Rayfield to get the key from
+        Key = {"BloodzTheBEsT"} -- List of keys that will be accepted by the system, can be RAW file links (pastebin, github etc) or simple strings ("hello","key22")
+     }
+  })
+  
+  local MainTab = Window:CreateTab("99 nights in the forest🦌🌳", nil) -- Title, Image
+  local MainSection = MainTab:CreateSection("Script")
+  
+  Rayfield:Notify({
+     Title = "BloodzScript Notification",
+     Content = "Enjoy the script",
+     Duration = 6.5,
+     Image = nil,})
+  
+  local Toggle = MainTab:CreateToggle({
+     Name = "Auto Diamond💎",
+     CurrentValue = false,
+     Flag = "togglescript", -- A flag is the identifier for the configuration file, make sure every element has a different flag if you're using configuration saving to ensure no overlaps
+     Callback = function(Value)
+  getgenv().WebhookURL = ""
+  getgenv().AutoFarm = Disabled 
+  loadstring(game:HttpGet("https://raw.githubusercontent.com/caomod2077/Script/refs/heads/main/Farm%20Diamond%20v2.lua"))()
+     end,
+  })
+  
+  local Button = MainTab:CreateButton({
+     Name = "Soluna🌌",
+     Callback = function()
+  loadstring(game:HttpGet("https://soluna-script.vercel.app/99-Nights-in-the-Forest.lua",true))()
+     end,
+  })
+  
+  local Button = MainTab:CreateButton({
+     Name = "Speed Hub🌩️",
+     Callback = function()
+  loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+     end,
+  })
+  
+  local SecondTab = Window:CreateTab("Arsenal🔫", nil) -- Title, Image
+  local SecondSection = SecondTab:CreateSection("Script")
+  
+  local Button = SecondTab:CreateButton({
+     Name = "HitBlox🎯",
+     Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hm5650/Hitblox/refs/heads/main/Hitblox"))()
+     end,
+  })
+  
+  local Button = SecondTab:CreateButton({
+   Name = "aimbot universal",
+   Callback = function()
+loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Aimbot-Universal-For-Mobile-and-PC-29153"))()
+   end,
+})
+
+  local ThirdTab = Window:CreateTab("Blox Fruit🍎", nil) -- Title, Image
+  local ThirdSection = ThirdTab:CreateSection("Script")
+  
+  local Button = ThirdTab:CreateButton({
+     Name = "Pvp Script⚔️",
+     Callback = function()
+  loadstring(game:HttpGet("https://gist.githubusercontent.com/HARJASCREATOR/b584f9d84ba066df24d5eed8c72ccf06/raw"))()
+     end,
+  })
+  
+  local Button = ThirdTab:CreateButton({
+     Name = "Redz Hub🧧",
+     Callback = function()
+  local Settings = {
+      JoinTeam = "Pirates"; -- Pirates / Marines
+      Translator = true;   -- true / false
+  }
+  
+  loadstring(game:HttpGet("https://raw.githubusercontent.com/tlredz/Scripts/refs/heads/main/main.luau"))(Settings)
+     end,
+  })
+  
+  local ForthTab = Window:CreateTab("Grow A Garden🚜", nil) -- Title, Image
+  local ForthSection = ForthTab:CreateSection("Script")
+  
+  local Button = ForthTab:CreateButton({
+     Name = "Speed Hub🌩",
+     Callback = function()
+     loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+     end,
+  })
+  
+  local FiveTab = Window:CreateTab("Evade", nil) -- Title, Image
+  local FiveSection = FiveTab:CreateSection("Script")
+  
+  local SixTab = Window:CreateTab("Steel A Brainrot🥷", nil) -- Title, Image
+  local SixSection = SixTab:CreateSection("Script")
+  
+  local Button = SixTab:CreateButton({
+   Name = "Alex Scripter🗵",
+   Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gilan80t/Alex-Scripts-Script/refs/heads/main/untidalexscript-obfuscated%20(3).lua"))()
+   end,
+})
+  
+  local Button = SixTab:CreateButton({
+   Name = "Chili hub🌶️",
+   Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/tienkhanh1/spicy/main/Chilli.lua"))()
+   end,
+})
+
+  local SevenTab = Window:CreateTab("Player Hacks👤 nil) -- Title, Image
+  local SevenSection = SevenTab:CreateSection("Script")
+  
+  local Button = SevenTab:CreateButton({
+   Name = "Infinite Jump Toggle🦘",
+   Callback = function()
+       --Toggles the infinite jump between on or off on every script run
+_G.infinjump = not _G.infinjump
+
+if _G.infinJumpStarted == nil then
+	--Ensures this only runs once to save resources
+	_G.infinJumpStarted = true
+	
+	--Notifies readiness
+	game.StarterGui:SetCore("SendNotification", {Title="Youtube Hub"; Text="Infinite Jump Activated!"; Duration=5;})
+
+	--The actual infinite jump
+	local plr = game:GetService('Players').LocalPlayer
+	local m = plr:GetMouse()
+	m.KeyDown:connect(function(k)
+		if _G.infinjump then
+			if k:byte() == 32 then
+			humanoid = game:GetService'Players'.LocalPlayer.Character:FindFirstChildOfClass('Humanoid')
+			humanoid:ChangeState('Jumping')
+			wait()
+			humanoid:ChangeState('Seated')
+			end
+		end
+	end)
+end
+   end,
+})
+
+local Slider = SevenTab:CreateSlider({
+   Name = "WalkSpeed Slider🏃",
+   Range = {16, 350},
+   Increment = 1,
+   Suffix = "Speed",
+   CurrentValue = 16,
+   Flag = "sliderws", -- A flag is the identifier for the configuration file, make sure every element has a different flag if you're using configuration saving to ensure no overlaps
+   Callback = function(Value)
+        game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = (Value)
+   end,
+})
+
+local Slider = SevenTab:CreateSlider({
+   Name = "JumpPower Slider🦘",
+   Range = {16, 350},
+   Increment = 1,
+   Suffix = "Speed",
+   CurrentValue = 16,
+   Flag = "sliderjp", -- A flag is the identifier for the configuration file, make sure every element has a different flag if you're using configuration saving to ensure no overlaps
+   Callback = function(Value)
+        game.Players.LocalPlayer.Character.Humanoid.JumpPower = (Value)
+   end,
+})
+
+local Button = SevenTab:CreateButton({
+   Name = "infiniteyield♾️",
+   Callback = function()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()
+   end,
+})
+
+local Button = SevenTab:CreateButton({
+   Name = "Fly Gui v3🪽",
+   Callback = function()
+--[[
+	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+]]
+loadstring(game:HttpGet("https://raw.githubusercontent.com/XNEOFF/FlyGuiV3/main/FlyGuiV3.txt"))()
+   end,
+})
